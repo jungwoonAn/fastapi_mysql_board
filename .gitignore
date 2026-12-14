@@ -1,0 +1,13 @@
+# backend
+.venv/
+__pycache__/
+.env
+
+# frontend
+node_modules/
+dist/
+build/
+
+# editor
+.idea/
+.vscode/
